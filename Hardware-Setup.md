@@ -11,3 +11,5 @@ What you need:
 *  If you want to track reflective tape: 12V LED rings (green recommended and get the 60, 80, and 100 mm sizes): https://www.superbrightleds.com/moreinfo/led-headlight-accent-lights/led-halo-angel-eye-headlight-accent-lights/49/#/tab/Overview
 
 *  If you want to see things at a distance: Lens: (will post after tests)
+
+Pictures: (coming soon)
