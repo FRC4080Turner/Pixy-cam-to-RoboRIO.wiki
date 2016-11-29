@@ -10,6 +10,14 @@ What you need:
 
 *  If you want to track reflective tape: 12V LED rings (green recommended and get the 60, 80, and 100 mm sizes): https://www.superbrightleds.com/moreinfo/led-headlight-accent-lights/led-halo-angel-eye-headlight-accent-lights/49/#/tab/Overview
 
-*  If you want to see things at a distance: Lens: (will post after tests)
+Lens choice: 
 
-Pictures: (coming soon)
+*  8mm focal length: http://www.ebay.com/itm/122198892672. Good for 1/2 to full field targeting.
+*  4mm focal length: (coming soon) 
+*  2.8mm focal length (default Pixy lens). Good for targeting from less than 1/3 field away (~20ft or less). 
+
+
+
+Setup pictures:
+
+
